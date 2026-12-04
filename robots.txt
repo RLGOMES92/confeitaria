@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://rlgomes92.github.io/confeitaria/sitemap.xml
+Sitemap: https://dapaz.vercel.app/sitemap.xml
